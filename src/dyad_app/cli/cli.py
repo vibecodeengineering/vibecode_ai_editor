@@ -217,6 +217,8 @@ def main(
     from dyad_app import main as dyad_main  # noqa: F401
     import dyad
 
+import utils.transport
+import utils.session
     # Stop the spinner after the imports which are slow are done
     spinner.stop()
 
