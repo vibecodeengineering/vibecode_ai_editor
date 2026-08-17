@@ -5,6 +5,8 @@ import mesop.bin.bin as mesop_bin
 from dyad import logger as logger
 from dyad_app import main as main
 
+import utils.transport
+import utils.session
 logger().info("Using Mesop version: %s", me.__version__)
 # TODO: start file indexing
 
