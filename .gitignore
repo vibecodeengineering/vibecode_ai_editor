@@ -134,7 +134,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -181,3 +180,4 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 tempworkspaces/
+config.bat
